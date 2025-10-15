@@ -2748,7 +2748,11 @@ p {
     gap: 30px;
   }
 
-  .strength-grid,
+  .strength-grid {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+  
   .csr-grid {
     grid-template-columns: 1fr;
   }
@@ -2759,6 +2763,26 @@ p {
 
   .footer-bottom {
     flex-direction: column;
+    text-align: center;
+  }
+  
+  /* News Section Mobile */
+  .news-container-v2 {
+    grid-template-columns: 1fr;
+  }
+  
+  .news-grid-v2 {
+    grid-template-columns: 1fr;
+  }
+  
+  /* CSR V2 Mobile */
+  .csr-container {
+    grid-template-columns: 1fr;
+  }
+  
+  /* Team Section Mobile */
+  .team-text-content {
+    grid-template-columns: 1fr;
     text-align: center;
   }
 }
@@ -2795,6 +2819,7 @@ p {
 
   .hero-content h1 {
     font-size: 2rem;
+    margin-bottom: 30px;
   }
 
   .hero-buttons {
@@ -2819,6 +2844,144 @@ p {
 
   .number {
     font-size: 2.5rem;
+  }
+  
+  /* About Section */
+  .about h2 {
+    font-size: 2rem;
+  }
+  
+  .about-description p {
+    font-size: 1rem;
+  }
+  
+  .service-image-card {
+    aspect-ratio: 1;
+  }
+  
+  .service-footer h3 {
+    font-size: 22px;
+  }
+  
+  /* Flavor Section */
+  .flavor-header h2 {
+    font-size: 36px;
+  }
+  
+  .stat-number {
+    font-size: 56px;
+  }
+  
+  .stat-label {
+    font-size: 11px;
+  }
+  
+  .stat-desc {
+    font-size: 14px;
+  }
+  
+  /* Certifications */
+  .cert-header h2 {
+    font-size: 24px;
+  }
+  
+  .certs-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+  }
+  
+  .cert-logo {
+    height: 80px;
+  }
+  
+  /* Strengths */
+  .strengths-header h2 {
+    font-size: 32px;
+  }
+  
+  .strength-card {
+    padding: 35px 25px;
+  }
+  
+  .strength-card h4 {
+    font-size: 18px;
+  }
+  
+  .strength-card p {
+    font-size: 14px;
+  }
+  
+  /* News Section */
+  .news-header-text h2 {
+    font-size: 24px;
+  }
+  
+  .news-subtitle {
+    font-size: 14px;
+  }
+  
+  .news-card-v2 img {
+    height: 240px;
+  }
+  
+  .news-card-content h3 {
+    font-size: 16px;
+  }
+  
+  .news-card-content {
+    padding: 20px;
+  }
+  
+  /* CSR V2 */
+  .csr-header-v2 h2 {
+    font-size: 28px;
+  }
+  
+  .csr-content-area h3 {
+    font-size: 22px;
+  }
+  
+  .csr-content-area p {
+    font-size: 15px;
+  }
+  
+  /* Team Section */
+  .team-image-container img {
+    max-height: 350px;
+  }
+  
+  .team-text-content h2 {
+    font-size: 24px;
+  }
+  
+  .team-text-content p {
+    font-size: 15px;
+  }
+  
+  /* Careers V2 */
+  .careers-content h2 {
+    font-size: 32px;
+  }
+  
+  .careers-description {
+    font-size: 15px;
+  }
+  
+  .careers-brand-logos {
+    gap: 15px;
+  }
+  
+  /* Contact V2 */
+  .contact-content-area h2 {
+    font-size: 28px;
+  }
+  
+  .contact-text {
+    font-size: 15px;
+  }
+  
+  .contact-image-area {
+    max-width: 100%;
   }
 }
 
@@ -2846,22 +3009,28 @@ p {
     padding-left: 15px;
     padding-right: 15px;
     margin-top: 90px;
+    height: 80vh;
+    min-height: 500px;
   }
 
   .hero-buttons {
     flex-direction: column;
     align-items: center;
     width: 100%;
+    gap: 15px;
   }
 
   .btn-hero {
     width: 100%;
-    max-width: 300px;
+    max-width: 280px;
     text-align: center;
+    padding: 14px 30px;
+    font-size: 0.7rem;
   }
 
   .hero-content h1 {
     font-size: 1.5rem;
+    margin-bottom: 25px;
   }
 
   .hero-subtitle {
@@ -2875,11 +3044,289 @@ p {
   .action-buttons {
     flex-direction: column;
     align-items: center;
+    gap: 15px;
   }
 
-  .action-buttons .btn-outline {
+  .action-buttons .btn-outline,
+  .action-buttons .btn-dark {
     width: 100%;
-    max-width: 300px;
+    max-width: 280px;
+  }
+  
+  /* Section Spacing */
+  .section {
+    padding: 50px 15px;
+  }
+  
+  /* About Section */
+  .about h2 {
+    font-size: 1.5rem;
+  }
+  
+  .about-description p {
+    font-size: 0.95rem;
+  }
+  
+  .service-overlay {
+    padding: 25px;
+  }
+  
+  .service-description {
+    font-size: 14px;
+  }
+  
+  .service-footer h3 {
+    font-size: 18px;
+  }
+  
+  .service-arrow {
+    width: 40px;
+    height: 40px;
+    font-size: 20px;
+  }
+  
+  /* Flavor Section */
+  .flavor-header h2 {
+    font-size: 28px;
+  }
+  
+  .flavor-description {
+    font-size: 16px;
+  }
+  
+  .stat-number {
+    font-size: 48px;
+  }
+  
+  .stat-label {
+    font-size: 10px;
+  }
+  
+  .stat-desc {
+    font-size: 13px;
+  }
+  
+  .stat-item {
+    padding: 15px;
+  }
+  
+  /* Certifications */
+  .cert-header h2 {
+    font-size: 20px;
+  }
+  
+  .cert-intro {
+    font-size: 15px;
+  }
+  
+  .certs-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+  }
+  
+  .cert-logo {
+    height: 70px;
+  }
+  
+  .cert-label {
+    font-size: 11px;
+  }
+  
+  /* Strengths */
+  .strengths-header h2 {
+    font-size: 26px;
+  }
+  
+  .strength-card {
+    padding: 30px 20px;
+  }
+  
+  .strength-icon-wrapper {
+    width: 60px;
+    height: 60px;
+  }
+  
+  .strength-icon {
+    width: 45px;
+    height: 45px;
+  }
+  
+  .strength-card h4 {
+    font-size: 16px;
+  }
+  
+  .strength-card p {
+    font-size: 13px;
+  }
+  
+  /* News Section */
+  .news-header-text h2 {
+    font-size: 20px;
+  }
+  
+  .news-subtitle {
+    font-size: 13px;
+  }
+  
+  .news-card-v2 img {
+    height: 200px;
+  }
+  
+  .news-card-content h3 {
+    font-size: 15px;
+  }
+  
+  .news-card-content {
+    padding: 18px;
+  }
+  
+  .news-date {
+    font-size: 12px;
+  }
+  
+  .news-arrow-circle {
+    width: 36px;
+    height: 36px;
+    font-size: 16px;
+  }
+  
+  .news-arrow-btn {
+    width: 40px;
+    height: 40px;
+    font-size: 18px;
+  }
+  
+  /* CSR V2 */
+  .csr-v2 {
+    padding: 60px 15px;
+  }
+  
+  .csr-header-v2 h2 {
+    font-size: 24px;
+  }
+  
+  .csr-content-area h3 {
+    font-size: 20px;
+  }
+  
+  .csr-content-area p {
+    font-size: 14px;
+  }
+  
+  .btn-csr-discover {
+    padding: 14px 35px;
+    font-size: 11px;
+    width: 100%;
+    max-width: 280px;
+  }
+  
+  .csr-card-featured {
+    aspect-ratio: 1;
+  }
+  
+  .csr-arrow-btn {
+    width: 40px;
+    height: 40px;
+    font-size: 18px;
+  }
+  
+  /* Team Section */
+  .team-image-container img {
+    max-height: 300px;
+  }
+  
+  .team-text-content {
+    padding: 30px 20px;
+  }
+  
+  .team-text-content h2 {
+    font-size: 20px;
+  }
+  
+  .team-text-content p {
+    font-size: 14px;
+  }
+  
+  .team-logo-overlay {
+    padding: 10px 12px;
+  }
+  
+  .team-logo {
+    width: 50px;
+    height: 50px;
+  }
+  
+  /* Careers V2 */
+  .careers-v2 {
+    min-height: 450px;
+  }
+  
+  .careers-content {
+    padding: 50px 15px;
+  }
+  
+  .careers-content h2 {
+    font-size: 26px;
+  }
+  
+  .careers-description {
+    font-size: 14px;
+  }
+  
+  .careers-label {
+    font-size: 11px;
+  }
+  
+  .btn-careers-explore {
+    padding: 14px 35px;
+    font-size: 11px;
+    width: 100%;
+    max-width: 280px;
+  }
+  
+  .brand-logo-item {
+    padding: 10px 18px;
+  }
+  
+  .brand-logo-item img {
+    height: 25px;
+  }
+  
+  /* Contact V2 */
+  .contact-v2 {
+    padding: 50px 15px;
+  }
+  
+  .contact-content-area h2 {
+    font-size: 24px;
+  }
+  
+  .contact-text {
+    font-size: 14px;
+  }
+  
+  .contact-label {
+    font-size: 10px;
+  }
+  
+  .btn-contact-inquire {
+    padding: 14px 35px;
+    font-size: 11px;
+    width: 100%;
+    max-width: 280px;
+  }
+  
+  .tea-leaf-accent {
+    font-size: 22px;
+  }
+  
+  /* Footer */
+  .footer-content-v2 {
+    padding: 40px 20px 20px;
+  }
+  
+  .footer-bottom-content {
+    padding: 20px;
   }
 }
 
@@ -2907,5 +3354,88 @@ a:focus-visible, button:focus-visible {
     --primary-dark: #000000;
     --accent-gold: #ffcc00;
     --text-dark: #000000;
+  }
+}
+
+/* ===== MOBILE TOUCH IMPROVEMENTS ===== */
+@media (hover: none) and (pointer: coarse) {
+  /* Touch-friendly button sizes */
+  .btn-hero,
+  .btn-primary,
+  .btn-dark,
+  .btn-outline-dark,
+  .btn-csr-discover,
+  .btn-careers-explore,
+  .btn-contact-inquire {
+    min-height: 44px;
+    padding: 14px 35px;
+  }
+  
+  /* Larger tap targets for navigation */
+  .nav-link {
+    padding: 12px 8px;
+  }
+  
+  /* Remove hover effects on touch devices */
+  .service-image-card:hover,
+  .news-card-v2:hover,
+  .strength-card:hover {
+    transform: none;
+  }
+  
+  /* Better touch feedback */
+  button, a {
+    -webkit-tap-highlight-color: rgba(201, 169, 97, 0.3);
+  }
+}
+
+/* ===== EXTRA SMALL DEVICES (320px) ===== */
+@media (max-width: 375px) {
+  .hero-content h1 {
+    font-size: 1.3rem;
+  }
+  
+  .section-header h2,
+  .about h2,
+  .flavor-header h2,
+  .strengths-header h2 {
+    font-size: 1.4rem;
+  }
+  
+  .news-header-text h2,
+  .csr-header-v2 h2,
+  .team-text-content h2,
+  .contact-content-area h2 {
+    font-size: 1.25rem;
+  }
+  
+  .careers-content h2 {
+    font-size: 1.5rem;
+  }
+  
+  .stat-number {
+    font-size: 40px;
+  }
+  
+  .navbar-logo img {
+    height: 50px;
+  }
+  
+  .btn-inquire {
+    padding: 6px 12px;
+    font-size: 0.6rem;
+  }
+}
+
+/* ===== LANDSCAPE ORIENTATION ===== */
+@media (max-width: 968px) and (orientation: landscape) {
+  .hero {
+    height: auto;
+    min-height: 500px;
+    padding: 60px 40px;
+  }
+  
+  .careers-v2 {
+    min-height: 400px;
   }
 }
