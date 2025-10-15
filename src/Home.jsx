@@ -553,44 +553,30 @@ export default function EmpireHome() {
         </section>
 
         {/* CONTACT SECTION */}
-        <section className="section contact">
-          <div className="section-header">
-            <p className="section-tag">CONTACT</p>
-            <h2>CONNECT WITH US</h2>
-          </div>
-          <p className="contact-intro">
-            We're here to assist with any questions about our brands, teas, services, or how
-            we can support your business. Reach out—our team is ready to help.
-          </p>
-          
-          <div className="contact-grid">
-            <div className="contact-info">
-              <h3>CONTACT</h3>
-              <p>Empire Teas (Pvt) Ltd,<br/>190/1 Siri Sumana Mawatha,<br/>Kelanimulla, Angoda,<br/>Sri Lanka.<br/>TC/E/PR/1144/611</p>
-              <a href="https://maps.google.com/maps" className="btn-outline">Get Directions</a>
-              <p><strong>PHONE:</strong> <a href="tel:+94112549001">(+94) 011-2549001</a></p>
-              <p><strong>FAX:</strong> (+94) 011-2549000</p>
-              <p><strong>EMAIL:</strong> <a href="mailto:info@empire.lk">info@empire.lk</a></p>
-            </div>
-            
-            <div className="contact-hours">
-              <h3>BUSINESS HOURS</h3>
-              <p><strong>09:00 A.M. TO 5:00 P.M.</strong><br/>Monday to Friday</p>
-              <p><strong>09:00 A.M. TO 2:00 P.M.</strong><br/>Alternate Saturdays</p>
-            </div>
-            
-            <div className="contact-social">
-              <h3>FOLLOW US</h3>
-              <div className="social-links">
-                <a href="https://www.facebook.com/EmpireTeasSL" target="_blank" rel="noreferrer">Facebook</a>
-                <a href="https://www.instagram.com/empire_teas/" target="_blank" rel="noreferrer">Instagram</a>
-                <a href="https://www.youtube.com" target="_blank" rel="noreferrer">Youtube</a>
-                <a href="https://www.linkedin.com/company/empire-teas-pvt-ltd" target="_blank" rel="noreferrer">Linkedin</a>
-              </div>
+        <section className="section contact-v2">
+          <div className="contact-decorations">
+            <div className="contact-decor-top-left"></div>
+            <div className="contact-decor-bottom-left"></div>
+            <div className="contact-decor-top-right">
+              <svg width="200" height="200" viewBox="0 0 200 200" fill="none">
+                <path d="M150 50 Q175 75 150 100 Q125 125 100 100 Q75 75 50 100" stroke="#8b7355" strokeWidth="1" opacity="0.3"/>
+              </svg>
             </div>
           </div>
           
-          <a href="/contact" className="btn-primary">INQUIRE NOW</a>
+          <div className="contact-container-v2">
+            <div className="contact-image-area reveal">
+              <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?w=800&q=80" alt="Tea with lemon and mobile" loading="lazy" />
+            </div>
+            
+            <div className="contact-content-area">
+              <div className="tea-leaf-accent">🍃</div>
+              <p className="contact-label">CONTACT</p>
+              <h2>CONNECT WITH US</h2>
+              <p className="contact-text">We're here to assist with any questions about our brands, teas, services, or how we can support your business. Reach out—our team is ready to help.</p>
+              <a href="/contact" className="btn-contact-inquire">INQUIRE NOW</a>
+            </div>
+          </div>
         </section>
       </main>
 
