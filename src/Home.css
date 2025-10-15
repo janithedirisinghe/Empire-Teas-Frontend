@@ -817,53 +817,98 @@ p {
 }
 
 /* ===== CERTIFICATIONS ===== */
+/* ===== CERTIFICATIONS SECTION ===== */
 .certifications {
-  background: var(--white);
+  background: #f8f5f0;
   text-align: center;
+  padding: 80px 20px;
+}
+
+.cert-header h2 {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 36px;
+  font-weight: 400;
+  color: #5a3825;
+  margin: 0 auto 30px;
+  letter-spacing: 0.5px;
+  max-width: 900px;
+  line-height: 1.4;
+  text-transform: uppercase;
 }
 
 .cert-intro {
-  max-width: 800px;
-  margin: 0 auto 60px;
-  font-size: 1.1rem;
+  max-width: 900px;
+  margin: 0 auto 70px;
+  font-family: 'Lato', sans-serif;
+  font-size: 17px;
   line-height: 1.8;
+  color: #6b5d52;
 }
 
-.certs {
-  display: flex;
-  gap: 40px;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: center;
+.certs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 50px 40px;
   max-width: 1200px;
   margin: 0 auto;
+  align-items: start;
 }
 
 .cert-item {
   display: flex;
+  flex-direction: column;
   align-items: center;
   justify-content: center;
+  gap: 20px;
   padding: 20px;
-  background: var(--background-light);
-  border-radius: var(--border-radius);
-  transition: var(--transition);
+  transition: all 0.3s ease;
 }
 
-.cert-item:hover {
-  transform: scale(1.05);
-  box-shadow: var(--shadow);
+.cert-logo {
+  width: 100%;
+  height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 15px;
 }
 
-.certs img {
-  max-height: 80px;
-  max-width: 140px;
-  opacity: 0.85;
-  transition: var(--transition);
+.cert-logo img {
+  max-height: 100%;
+  max-width: 100%;
   object-fit: contain;
+  transition: all 0.3s ease;
+  filter: grayscale(0%) brightness(1);
 }
 
-.certs img:hover {
-  opacity: 1;
+.cert-item:hover .cert-logo img {
+  transform: scale(1.08);
+  filter: grayscale(0%) brightness(1.05);
+}
+
+.cert-label {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  color: #8b7355;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .certs-grid {
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 40px 30px;
+  }
+  
+  .cert-logo {
+    height: 100px;
+  }
+  
+  .cert-header h2 {
+    font-size: 28px;
+  }
 }
 
 /* ===== STRENGTHS SECTION ===== */

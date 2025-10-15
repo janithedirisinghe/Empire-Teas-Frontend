@@ -282,7 +282,7 @@ export default function EmpireHome() {
 
         {/* CERTIFICATIONS SECTION */}
         <section className="section certifications">
-          <div className="section-header">
+          <div className="cert-header">
             <h2>WE ARE CONTINUOUSLY ENSURING OUR SELF-WORK TOWARDS QS DIRECTION</h2>
           </div>
           <p className="cert-intro">
@@ -291,28 +291,49 @@ export default function EmpireHome() {
             highest benchmarks of purity, consistency, and trust.
           </p>
           
-          <div className="certs reveal">
+          <div className="certs-grid reveal">
             <div className="cert-item">
-              <img src="/assets/factory.jpg" alt="LION LOGO" loading="lazy" />
+              <div className="cert-logo">
+                <img src="https://www.pureceylontea.com/wp-content/uploads/2020/09/ceylon-tea-logo.png" alt="Ceylon Tea Logo" loading="lazy" />
+              </div>
+              <p className="cert-label">LION LOGO</p>
             </div>
             <div className="cert-item">
-              <img src="/assets/factory.jpg" alt="IFS" loading="lazy" />
+              <div className="cert-logo">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/IFS_Food_logo.svg/1200px-IFS_Food_logo.svg.png" alt="IFS Food" loading="lazy" />
+              </div>
+              <p className="cert-label">IFS</p>
             </div>
             <div className="cert-item">
-              <img src="/assets/factory.jpg" alt="BRCGS" loading="lazy" />
+              <div className="cert-logo">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/BRC_Global_Standards_logo.svg/1200px-BRC_Global_Standards_logo.svg.png" alt="BRCGS" loading="lazy" />
+              </div>
+              <p className="cert-label">BRCGS</p>
             </div>
             <div className="cert-item">
-              <img src="/assets/factory.jpg" alt="FSSC 22000" loading="lazy" />
+              <div className="cert-logo">
+                <img src="https://www.fssc.com/wp-content/uploads/2023/04/FSSC-22000-Logo.png" alt="FSSC 22000" loading="lazy" />
+              </div>
+              <p className="cert-label">FSSC 22000</p>
             </div>
             <div className="cert-item">
-              <img src="/assets/factory.jpg" alt="ISO 9001:2025" loading="lazy" />
+              <div className="cert-logo">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/ISO_9001_logo.svg/1200px-ISO_9001_logo.svg.png" alt="ISO 9001" loading="lazy" />
+              </div>
+              <p className="cert-label">ISO 9001:2025</p>
             </div>
             <div className="cert-item">
-              <img src="/assets/factory.jpg" alt="FDA" loading="lazy" />
+              <div className="cert-logo">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/US-FDA-Logo.svg/1200px-US-FDA-Logo.svg.png" alt="FDA" loading="lazy" />
+              </div>
+              <p className="cert-label">FDA</p>
             </div>
-            <div className="cert-item">
-              <img src="/assets/factory.jpg" alt="GMP" loading="lazy" />
-            </div>
+            {/* <div className="cert-item">
+              <div className="cert-logo">
+                <img src="https://www.gmp-compliance.org/files/images/logo_gmp.png" alt="GMP" loading="lazy" />
+              </div>
+              <p className="cert-label">GMP</p>
+            </div> */}
           </div>
         </section>
 
