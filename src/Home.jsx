@@ -416,6 +416,60 @@ export default function EmpireHome() {
           </div>
         </section>
 
+        {/* NEWS & INSIGHTS SECTION */}
+        <section className="section news-insights">
+          <div className="news-container-v2">
+            <div className="news-header-text">
+              <p className="section-tag-blue">STAY UPDATED</p>
+              <h2>NEWS & INSIGHTS</h2>
+              <p className="news-subtitle">Curious to know what's brewing at Empire Teas? Stay up-to-date with the latest happenings, company milestones, new product launches, industry trends & more.</p>
+              <div className="news-nav-arrows">
+                <button className="news-arrow-btn" aria-label="Previous news">←</button>
+                <button className="news-arrow-btn" aria-label="Next news">→</button>
+              </div>
+            </div>
+
+            <div className="news-grid-v2">
+              <div className="news-card-v2 reveal">
+                <img src="https://images.unsplash.com/photo-1556761175-4b46a572b786?w=800&q=80" alt="Empire Teas in Sri Lankan Media" loading="lazy" />
+                <div className="news-card-content">
+                  <h3>Empire Teas in Sri Lankan Media: Celebrating 25 Years of Global Success</h3>
+                  <div className="news-card-footer">
+                    <div className="news-date">
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                        <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                        <line x1="16" y1="2" x2="16" y2="6"></line>
+                        <line x1="8" y1="2" x2="8" y2="6"></line>
+                        <line x1="3" y1="10" x2="21" y2="10"></line>
+                      </svg>
+                      <span>August 22, 2025</span>
+                    </div>
+                    <button className="news-arrow-circle" aria-label="Read more">→</button>
+                  </div>
+                </div>
+              </div>
+              <div className="news-card-v2 reveal">
+                <img src="https://images.unsplash.com/photo-1564890369478-c89ca6d9cde9?w=800&q=80" alt="25 Years of Empire Teas" loading="lazy" />
+                <div className="news-card-content">
+                  <h3>25 Years of Empire Teas: A Journey of Passion, Purpose, and Authentic Ceylon Tea</h3>
+                  <div className="news-card-footer">
+                    <div className="news-date">
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                        <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                        <line x1="16" y1="2" x2="16" y2="6"></line>
+                        <line x1="8" y1="2" x2="8" y2="6"></line>
+                        <line x1="3" y1="10" x2="21" y2="10"></line>
+                      </svg>
+                      <span>August 5, 2025</span>
+                    </div>
+                    <button className="news-arrow-circle" aria-label="Read more">→</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
         {/* CSR SECTION */}
         <section className="section csr">
           <div className="section-header">
