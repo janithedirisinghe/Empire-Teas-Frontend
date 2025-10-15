@@ -1504,6 +1504,241 @@ p {
   border-color: var(--accent-gold);
 }
 
+/* ===== CSR V2 SECTION (NEW DESIGN) ===== */
+.csr-v2 {
+  background: #f8f3ed;
+  padding: 80px 20px;
+  position: relative;
+  overflow: hidden;
+}
+
+.csr-decorations {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.csr-decor-left {
+  position: absolute;
+  top: 5%;
+  left: 0;
+  width: 200px;
+  height: 200px;
+  opacity: 0.15;
+}
+
+.tea-cup-decor {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transform: rotate(-15deg);
+}
+
+.csr-decor-right {
+  position: absolute;
+  top: 10%;
+  right: 0;
+  width: 250px;
+  height: 250px;
+  opacity: 0.15;
+}
+
+.tea-leaves-decor {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transform: rotate(15deg);
+}
+
+.csr-header-v2 {
+  text-align: center;
+  max-width: 900px;
+  margin: 0 auto 60px;
+  position: relative;
+  z-index: 2;
+}
+
+.tea-leaf-small {
+  font-size: 24px;
+  margin-bottom: 10px;
+  opacity: 0.6;
+}
+
+.csr-tag {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #8b7355;
+  margin-bottom: 15px;
+  display: block;
+}
+
+.csr-header-v2 h2 {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 40px;
+  font-weight: 400;
+  color: #5a3825;
+  margin: 0;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  line-height: 1.3;
+}
+
+.csr-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  align-items: center;
+  position: relative;
+  z-index: 2;
+}
+
+.csr-card-featured {
+  position: relative;
+  border-radius: 20px;
+  overflow: hidden;
+  aspect-ratio: 1.1;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.15);
+}
+
+.csr-card-featured img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.csr-card-featured:hover img {
+  transform: scale(1.05);
+}
+
+.csr-card-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(to bottom, rgba(0,0,0,0) 0%, rgba(0,0,0,0.1) 100%);
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding: 30px;
+}
+
+.csr-nav-arrows {
+  display: flex;
+  gap: 12px;
+}
+
+.csr-arrow-btn {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: white;
+  border: 1px solid rgba(255,255,255,0.5);
+  font-size: 20px;
+  color: #5a3825;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  backdrop-filter: blur(10px);
+}
+
+.csr-arrow-btn:hover {
+  background: #5a3825;
+  color: white;
+  border-color: #5a3825;
+  transform: scale(1.05);
+}
+
+.csr-content-area {
+  padding: 20px 0;
+}
+
+.csr-content-area h3 {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 28px;
+  font-weight: 400;
+  color: #5a3825;
+  margin: 0 0 25px 0;
+  line-height: 1.4;
+  letter-spacing: 0.3px;
+  text-transform: none;
+}
+
+.csr-content-area p {
+  font-family: 'Lato', sans-serif;
+  font-size: 16px;
+  line-height: 1.8;
+  color: #6b5d52;
+  margin: 0 0 35px 0;
+}
+
+.btn-csr-discover {
+  background: #5a3825;
+  color: white;
+  padding: 16px 40px;
+  border-radius: 50px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  display: inline-block;
+  border: 2px solid #5a3825;
+}
+
+.btn-csr-discover:hover {
+  background: #6b4530;
+  border-color: #6b4530;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(90, 56, 37, 0.3);
+}
+
+/* Responsive for CSR V2 */
+@media (max-width: 1024px) {
+  .csr-container {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  
+  .csr-content-area {
+    text-align: center;
+  }
+  
+  .csr-card-featured {
+    max-width: 600px;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 768px) {
+  .csr-header-v2 h2 {
+    font-size: 32px;
+  }
+  
+  .csr-content-area h3 {
+    font-size: 24px;
+  }
+  
+  .csr-decor-left,
+  .csr-decor-right {
+    display: none;
+  }
+}
+
 /* ===== CAREERS SECTION ===== */
 .careers {
   background: var(--background-light);

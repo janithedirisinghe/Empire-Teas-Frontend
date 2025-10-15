@@ -471,37 +471,38 @@ export default function EmpireHome() {
         </section>
 
         {/* CSR SECTION */}
-        <section className="section csr">
-          <div className="section-header">
-            <p className="section-tag">CORPORATE SOCIAL RESPONSIBILITY</p>
-            <h2>EMPOWERING COMMUNITIES & ENRICHING FUTURES</h2>
+        <section className="section csr-v2">
+          <div className="csr-decorations">
+            <div className="csr-decor-left">
+              <img src="https://images.unsplash.com/photo-1564890369478-c89ca6d9cde9?w=400&q=80" alt="Tea cup decoration" className="tea-cup-decor" />
+            </div>
+            <div className="csr-decor-right">
+              <img src="https://images.unsplash.com/photo-1571934811356-5cc061b6821f?w=400&q=80" alt="Tea leaves decoration" className="tea-leaves-decor" />
+            </div>
           </div>
           
-          <div className="csr-grid">
-            <a href="/csr/world-education-day" className="csr-card reveal">
-              <img src="/assets/factory.jpg" alt="World Education Day" loading="lazy" />
-              <div className="csr-content">
-                <h4>Celebrating World Education Day 2025: Empowering Young Minds with Empire Teas</h4>
-                <p>World Education Day 2025, Empire team is committed to nurturing young minds, fostering leadership, and supporting families who shape our nation's future and the tea industry.</p>
-                <span className="csr-link">DISCOVER MORE</span>
+          <div className="csr-header-v2">
+            <div className="tea-leaf-small">🍃</div>
+            <p className="csr-tag">CORPORATE SOCIAL RESPONSIBILITY</p>
+            <h2>EMPOWERING COMMUNITIES &<br/>ENRICHING FUTURES</h2>
+          </div>
+          
+          <div className="csr-container">
+            <div className="csr-card-featured reveal">
+              <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?w=800&q=80" alt="Project at Sri Rajasinghe College" loading="lazy" />
+              <div className="csr-card-overlay">
+                <div className="csr-nav-arrows">
+                  <button className="csr-arrow-btn" aria-label="Previous">←</button>
+                  <button className="csr-arrow-btn" aria-label="Next">→</button>
+                </div>
               </div>
-            </a>
-            <a href="/csr/womens-health" className="csr-card reveal">
-              <img src="/assets/factory.jpg" alt="Women's Health" loading="lazy" />
-              <div className="csr-content">
-                <h4>Empowering Women's Health & Wellness at Empire Institute</h4>
-                <p>On International Women's Day 2025, we not only focused on enhancing the physical and mental well-being of women, but also emphasized the important role men can play in supporting women's health and wellness.</p>
-                <span className="csr-link">DISCOVER MORE</span>
-              </div>
-            </a>
-            <a href="/csr/donation" className="csr-card reveal">
-              <img src="/assets/factory.jpg" alt="Donation" loading="lazy" />
-              <div className="csr-content">
-                <h4>Donation of Dry Rations to Ratmalana College for the Deaf</h4>
-                <p>Giving back to the community is at the heart of Empire Teas. We're thrilled to have distributed dry rations to Ratmalana College for the Deaf, helping to support these extraordinary students.</p>
-                <span className="csr-link">DISCOVER MORE</span>
-              </div>
-            </a>
+            </div>
+            
+            <div className="csr-content-area">
+              <h3>Project at Sri Rajasinghe College, Kotikawaththa</h3>
+              <p>At Empire Teas, we believe that every child deserves access to clean, safe, and dignified sanitation facilities. Good hygiene is essential not just for health, but for building confidence and ensuring uninterrupted education.</p>
+              <a href="/csr/sri-rajasinghe" className="btn-csr-discover">DISCOVER MORE</a>
+            </div>
           </div>
         </section>
 
