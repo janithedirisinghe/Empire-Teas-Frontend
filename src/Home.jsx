@@ -225,7 +225,7 @@ export default function EmpireHome() {
               </div>
             </div>
             <div className="service-image-card reveal">
-              <img src="https://images.unsplash.com/photo-1597318112836-74e9b3ba7edb?w=800&q=80" alt="Bulk Teas" loading="lazy" />
+              <img src="https://domf5oio6qrcr.cloudfront.net/medialibrary/8468/Tea.jpg" alt="Bulk Teas" loading="lazy" />
               <div className="service-overlay">
                 <p className="service-description">Bulk teas, expertly sourced and graded—trusted by brands for quality, scale, and consistency.</p>
                 <hr className="service-divider" />
@@ -240,46 +240,43 @@ export default function EmpireHome() {
 
         {/* A WORLD OF FLAVOR SECTION */}
         <section id="flavor" className="section flavor">
-          <div className="section-header">
+          <div className="flavor-header">
+            <p className="section-welcome">WE'VE GOT IT ALL COVERED</p>
             <h2>A WORLD OF FLAVOR</h2>
           </div>
-          <div className="content-grid">
-            <div>
-              <p>
-                We are committed to creating memorable tea experiences worldwide. With a growing
-                international presence, we pride ourselves on exceeding customer expectations
-                and building unwavering partnerships while ensuring that each cup brewed is a
-                perfect blend of tradition, innovation, and flavor.
-              </p>
-            </div>
-            <img src="/assets/factory.jpg" alt="Tea plantation" loading="lazy" className="reveal" />
-          </div>
+          
+          <p className="flavor-description">
+            We are committed to creating memorable tea experiences worldwide. With a growing
+            international presence, we pride ourselves on exceeding customer expectations
+            and building unwavering partnerships while ensuring that each cup brewed is a
+            perfect blend of tradition, innovation, and flavor.
+          </p>
 
           {/* Stats Section */}
           <div className="stats reveal" ref={statsRef} role="list" aria-label="Company statistics">
             <div role="listitem" className="stat-item">
-              <div className="stat-icon">🌍</div>
-              <div className="number">{counts[0]}+</div>
-              <div className="label">COUNTRIES</div>
-              <p className="stat-desc">Our Teas Reach Nearly 70+ Countries.</p>
+              {/* <div className="stat-icon">🌍</div> */}
+              <h3 className="stat-label">GLOBAL REACH</h3>
+              <div className="stat-number">{counts[0]}+</div>
+              <p className="stat-desc">Our Teas Reach Nearly<br/>70+ Countries.</p>
             </div>
             <div role="listitem" className="stat-item">
-              <div className="stat-icon">🍵</div>
-              <div className="number">{counts[1]}B+</div>
-              <div className="label">CUPS OF TEA</div>
+              {/* <div className="stat-icon">🍵</div> */}
+              <h3 className="stat-label">CUPS OF TEA</h3>
+              <div className="stat-number">{counts[1]}B+</div>
               <p className="stat-desc">7 Billion Cups Of Tea</p>
             </div>
             <div role="listitem" className="stat-item">
-              <div className="stat-icon">📈</div>
-              <div className="number">{counts[2]}M+</div>
-              <div className="label">ANNUAL EXPORTS</div>
-              <p className="stat-desc">14 Million Kgs Exported Annually.</p>
+              {/* <div className="stat-icon">�</div> */}
+              <h3 className="stat-label">ANNUAL EXPORTS</h3>
+              <div className="stat-number">{counts[2]}M+</div>
+              <p className="stat-desc">14 Million Kgs Exported<br/>Annually.</p>
             </div>
           </div>
 
           <div className="action-buttons">
-            <a href="/about" className="btn-outline">ABOUT EMPIRE TEAS</a>
-            <a href="/services" className="btn-outline">EXPLORE OUR SERVICES</a>
+            <a href="/about" className="btn-dark">ABOUT EMPIRE TEAS</a>
+            <a href="/services" className="btn-outline-dark">EXPLORE OUR SERVICES</a>
           </div>
         </section>
 
