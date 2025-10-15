@@ -2365,6 +2365,239 @@ p {
   color: var(--white);
 }
 
+/* ===== FOOTER V2 (NEW DESIGN) ===== */
+.footer-v2 {
+  background: #eee4d5;
+  color: #5a3825;
+  padding: 0;
+}
+
+.footer-content-v2 {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 80px 60px 60px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 60px;
+}
+
+.footer-column h4 {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: #5a3825;
+  margin-bottom: 25px;
+}
+
+.footer-address {
+  font-family: 'Lato', sans-serif;
+  font-size: 14px;
+  line-height: 1.8;
+  color: #6b5d52;
+  margin-bottom: 20px;
+}
+
+.footer-directions {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: 'Lato', sans-serif;
+  font-size: 14px;
+  color: #5a3825;
+  text-decoration: none;
+  margin-bottom: 25px;
+  transition: all 0.3s ease;
+}
+
+.footer-directions:hover {
+  color: #c9a961;
+  gap: 12px;
+}
+
+.footer-directions svg {
+  width: 16px;
+  height: 16px;
+}
+
+.footer-contact-details {
+  margin-top: 20px;
+}
+
+.footer-contact-details p {
+  font-family: 'Lato', sans-serif;
+  font-size: 14px;
+  line-height: 2;
+  color: #6b5d52;
+  margin: 0;
+}
+
+.footer-contact-details strong {
+  font-weight: 600;
+  color: #5a3825;
+}
+
+.footer-contact-details a {
+  color: #6b5d52;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-contact-details a:hover {
+  color: #c9a961;
+}
+
+.footer-hours {
+  margin-bottom: 35px;
+}
+
+.footer-hours p {
+  font-family: 'Lato', sans-serif;
+  font-size: 14px;
+  line-height: 1.8;
+  color: #6b5d52;
+  margin-bottom: 15px;
+}
+
+.footer-hours strong {
+  font-weight: 600;
+  color: #5a3825;
+}
+
+.footer-social-title {
+  margin-top: 35px;
+}
+
+.footer-social-icons {
+  display: flex;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.footer-social-icons a {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #c9a961;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  transition: all 0.3s ease;
+}
+
+.footer-social-icons a:hover {
+  background: #5a3825;
+  transform: translateY(-3px);
+}
+
+.footer-social-icons svg {
+  width: 18px;
+  height: 18px;
+}
+
+.footer-column a {
+  display: block;
+  font-family: 'Lato', sans-serif;
+  font-size: 14px;
+  color: #6b5d52;
+  text-decoration: none;
+  margin-bottom: 12px;
+  transition: all 0.3s ease;
+}
+
+.footer-column a:hover {
+  color: #5a3825;
+  padding-left: 5px;
+}
+
+.footer-brands-title {
+  margin-top: 35px;
+}
+
+.footer-bottom-v2 {
+  border-top: 1px solid rgba(90, 56, 37, 0.15);
+  background: #f8f3ed;
+}
+
+.footer-bottom-content {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 25px 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.footer-bottom-v2 p {
+  font-family: 'Lato', sans-serif;
+  font-size: 13px;
+  color: #6b5d52;
+  margin: 0;
+}
+
+.footer-bottom-links {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.footer-bottom-links a {
+  font-family: 'Lato', sans-serif;
+  font-size: 13px;
+  color: #6b5d52;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-bottom-links a:hover {
+  color: #5a3825;
+}
+
+.footer-bottom-links .separator {
+  color: #6b5d52;
+  opacity: 0.5;
+}
+
+.footer-powered {
+  color: #8b7355;
+  font-size: 13px;
+}
+
+/* Responsive for Footer V2 */
+@media (max-width: 1024px) {
+  .footer-content-v2 {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+    padding: 60px 40px 40px;
+  }
+  
+  .footer-bottom-content {
+    padding: 20px 40px;
+  }
+}
+
+@media (max-width: 768px) {
+  .footer-content-v2 {
+    grid-template-columns: 1fr;
+    gap: 35px;
+    padding: 50px 30px 30px;
+  }
+  
+  .footer-bottom-content {
+    flex-direction: column;
+    text-align: center;
+    padding: 20px 30px;
+  }
+  
+  .footer-bottom-links {
+    order: -1;
+  }
+}
+
 /* ===== REVEAL ANIMATIONS ===== */
 .reveal {
   opacity: 0;
