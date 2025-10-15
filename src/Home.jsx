@@ -506,6 +506,28 @@ export default function EmpireHome() {
           </div>
         </section>
 
+        {/* OUR TEAM SECTION */}
+        <section className="section our-team">
+          <div className="team-decorations">
+            <div className="team-decor-left"></div>
+            <div className="team-decor-right"></div>
+          </div>
+          
+          <div className="team-content-wrapper">
+            <div className="team-image-container reveal">
+              <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=1200&q=80" alt="Empire Teas Management Team" loading="lazy" />
+              <div className="team-logo-overlay">
+                {/* <img src="/assets/logo.png" alt="Empire Teas Logo" className="team-logo" /> */}
+              </div>
+            </div>
+            
+            <div className="team-text-content">
+              <h2>OUR TEAM, OUR STRENGTH</h2>
+              <p>Our management team is a diverse group of highly experienced and qualified professionals, each bringing expertise from various fields. United by a shared vision and passion for excellence, they drive Empire Teas forward with dedication, skill, and a commitment to delivering the best in every sip.</p>
+            </div>
+          </div>
+        </section>
+
         {/* CAREERS SECTION */}
         <section className="section careers">
           <div className="section-header">
