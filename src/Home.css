@@ -1893,6 +1893,168 @@ p {
   font-size: 1.1rem;
 }
 
+/* ===== CAREERS V2 SECTION (NEW DESIGN) ===== */
+.careers-v2 {
+  position: relative;
+  padding: 0;
+  min-height: 600px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.careers-background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+.careers-background img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.careers-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    to bottom,
+    rgba(90,56,37,0.75) 0%,
+    rgba(90,56,37,0.65) 50%,
+    rgba(90,56,37,0.75) 100%
+  );
+  z-index: 2;
+}
+
+.careers-content {
+  position: relative;
+  z-index: 3;
+  text-align: center;
+  max-width: 900px;
+  padding: 80px 20px;
+  color: white;
+}
+
+.careers-brand-logos {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+}
+
+.brand-logo-item {
+  background: rgba(255,255,255,0.1);
+  padding: 15px 25px;
+  border-radius: 8px;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255,255,255,0.2);
+}
+
+.brand-logo-item img {
+  height: 40px;
+  width: auto;
+  object-fit: contain;
+  opacity: 0.9;
+}
+
+.careers-label {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.9);
+  margin-bottom: 20px;
+}
+
+.careers-content h2 {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 48px;
+  font-weight: 400;
+  color: white;
+  margin: 0 0 25px 0;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  line-height: 1.2;
+}
+
+.careers-description {
+  font-family: 'Lato', sans-serif;
+  font-size: 18px;
+  line-height: 1.7;
+  color: rgba(255,255,255,0.95);
+  margin: 0 0 40px 0;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.btn-careers-explore {
+  background: white;
+  color: #5a3825;
+  padding: 16px 45px;
+  border-radius: 50px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  display: inline-block;
+  border: 2px solid white;
+}
+
+.btn-careers-explore:hover {
+  background: transparent;
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(255,255,255,0.2);
+}
+
+/* Responsive for Careers V2 */
+@media (max-width: 768px) {
+  .careers-v2 {
+    min-height: 500px;
+  }
+  
+  .careers-content {
+    padding: 60px 20px;
+  }
+  
+  .careers-content h2 {
+    font-size: 36px;
+  }
+  
+  .careers-description {
+    font-size: 16px;
+  }
+  
+  .careers-brand-logos {
+    gap: 20px;
+    margin-bottom: 30px;
+  }
+  
+  .brand-logo-item {
+    padding: 12px 20px;
+  }
+  
+  .brand-logo-item img {
+    height: 30px;
+  }
+}
+
 /* ===== CONTACT SECTION ===== */
 .contact {
   background: var(--white);

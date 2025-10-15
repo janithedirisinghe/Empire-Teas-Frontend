@@ -529,13 +529,27 @@ export default function EmpireHome() {
         </section>
 
         {/* CAREERS SECTION */}
-        <section className="section careers">
-          <div className="section-header">
-            <p className="section-tag">CAREERS</p>
-            <h2>LIFE AT EMPIRE TEAS</h2>
+        <section className="section careers-v2">
+          <div className="careers-background">
+            <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=1600&q=80" alt="Empire Teas Office" loading="lazy" />
+            <div className="careers-overlay"></div>
           </div>
-          <p className="careers-intro">Join the Empire Teas family. See what's brewing in careers.</p>
-          <a href="/careers" className="btn-primary">EXPLORE OPEN POSITIONS</a>
+          
+          <div className="careers-content">
+            <div className="careers-brand-logos">
+              {/* <div className="brand-logo-item">
+                <img src="https://via.placeholder.com/80x40/ff0000/ffffff?text=HYSON" alt="Hyson" />
+              </div>
+              <div className="brand-logo-item">
+                <img src="https://via.placeholder.com/100x50/4169E1/ffffff?text=THURSON" alt="Thurson" />
+              </div> */}
+            </div>
+            
+            <p className="careers-label">CAREERS</p>
+            <h2>LIFE AT EMPIRE TEAS</h2>
+            <p className="careers-description">Join the Empire Teas family. See what's brewing in careers.</p>
+            <a href="/careers" className="btn-careers-explore">EXPLORE OPEN POSITIONS</a>
+          </div>
         </section>
 
         {/* CONTACT SECTION */}
