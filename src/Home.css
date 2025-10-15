@@ -819,7 +819,7 @@ p {
 /* ===== CERTIFICATIONS ===== */
 /* ===== CERTIFICATIONS SECTION ===== */
 .certifications {
-  background: #f8f5f0;
+  background: #fff9ef;
   text-align: center;
   padding: 80px 20px;
 }
@@ -911,51 +911,127 @@ p {
   }
 }
 
-/* ===== STRENGTHS SECTION ===== */
+/* ===== OUR STRENGTHS SECTION ===== */
 .strengths {
-  background: var(--background-light);
+  background: #fff9ef;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.strengths-header {
+  margin-bottom: 60px;
+}
+
+.strengths-header .tea-leaf-decoration {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.strengths-header .section-welcome {
+  font-size: 14px;
+  letter-spacing: 2px;
+  color: #8b7355;
+  margin-bottom: 15px;
+  font-weight: 400;
+}
+
+.strengths-header h2 {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 48px;
+  font-weight: 400;
+  color: #5a3825;
+  margin: 0;
+  letter-spacing: 1px;
 }
 
 .strength-grid {
-  max-width: 1200px;
+  max-width: 1400px;
   margin: 0 auto;
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  grid-template-columns: repeat(3, 1fr);
   gap: 30px;
+  align-items: start;
 }
 
 .strength-card {
-  background: var(--white);
-  padding: 40px 30px;
-  border-radius: var(--border-radius);
-  text-decoration: none;
-  color: inherit;
-  transition: var(--transition);
-  box-shadow: var(--shadow);
-  border-left: 4px solid var(--accent-gold);
+  background: white;
+  padding: 50px 35px;
+  border-radius: 20px;
+  text-align: center;
+  transition: all 0.3s ease;
+  border: 1px solid #e8dcc8;
+  cursor: default;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
 
 .strength-card:hover {
-  transform: translateX(8px);
-  box-shadow: var(--shadow-lg);
-  border-left-color: var(--primary-green);
+  transform: translateY(-5px);
+  box-shadow: 0 15px 40px rgba(90, 56, 37, 0.1);
+  border-color: #c9a961;
+}
+
+.strength-icon-wrapper {
+  width: 80px;
+  height: 80px;
+  margin: 0 auto 25px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .strength-icon {
-  font-size: 2.5rem;
-  margin-bottom: 20px;
+  width: 60px;
+  height: 60px;
+  color: #c9a961;
+  transition: all 0.3s ease;
+}
+
+.strength-card:hover .strength-icon {
+  color: #5a3825;
+  transform: scale(1.1);
 }
 
 .strength-card h4 {
-  font-size: 1.125rem;
-  margin-bottom: 15px;
-  color: var(--primary-dark);
-  font-weight: 700;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 20px;
+  font-weight: 500;
+  margin-bottom: 20px;
+  color: #5a3825;
+  line-height: 1.4;
+  letter-spacing: 0.3px;
 }
 
 .strength-card p {
+  font-family: 'Lato', sans-serif;
   line-height: 1.7;
-  font-size: 0.95rem;
+  font-size: 15px;
+  color: #6b5d52;
+  margin: 0;
+  font-weight: 400;
+}
+
+@media (max-width: 1024px) {
+  .strength-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .strength-grid {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+  
+  .strengths-header h2 {
+    font-size: 36px;
+  }
+  
+  .strength-card {
+    padding: 40px 30px;
+  }
 }
 
 /* ===== CSR SECTION ===== */

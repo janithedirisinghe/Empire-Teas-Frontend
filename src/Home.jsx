@@ -339,41 +339,80 @@ export default function EmpireHome() {
 
         {/* OUR STRENGTHS SECTION */}
         <section className="section strengths">
-          <div className="section-header">
+          <div className="strengths-header">
+            <div className="tea-leaf-decoration">🍃</div>
+            <p className="section-welcome">DISCOVER EMPIRE TEAS</p>
             <h2>OUR STRENGTHS</h2>
           </div>
           
           <div className="strength-grid">
-            <a href="/about" className="strength-card reveal">
-              <div className="strength-icon">🏛️</div>
+            <div className="strength-card reveal">
+              <div className="strength-icon-wrapper">
+                <svg className="strength-icon" viewBox="0 0 64 64" fill="none" stroke="currentColor" strokeWidth="1.5">
+                  <path d="M32 8L40 24H24L32 8Z M16 24L24 40H40L48 24 M32 40V56 M24 56H40"/>
+                </svg>
+              </div>
               <h4>Rooted in Heritage, Refined Through Generations</h4>
               <p>Three generations of tea mastery shape our blends—crafted with tradition, passion, and deep expertise.</p>
-            </a>
-            <a href="/about" className="strength-card reveal">
-              <div className="strength-icon">👥</div>
+            </div>
+            <div className="strength-card reveal">
+              <div className="strength-icon-wrapper">
+                <svg className="strength-icon" viewBox="0 0 64 64" fill="none" stroke="currentColor" strokeWidth="1.5">
+                  <circle cx="32" cy="20" r="8"/>
+                  <path d="M20 56C20 46 25 40 32 40C39 40 44 46 44 56"/>
+                  <circle cx="18" cy="24" r="6"/>
+                  <path d="M10 52C10 44 13 40 18 40"/>
+                  <circle cx="46" cy="24" r="6"/>
+                  <path d="M54 52C54 44 51 40 46 40"/>
+                </svg>
+              </div>
               <h4>Expert Team of Tea Connoisseurs</h4>
               <p>Our skilled team handles every stage—from sourcing to market—with precision, care, and a focus on quality.</p>
-            </a>
-            <a href="/about" className="strength-card reveal">
-              <div className="strength-icon">🏭</div>
+            </div>
+            <div className="strength-card reveal">
+              <div className="strength-icon-wrapper">
+                <svg className="strength-icon" viewBox="0 0 64 64" fill="none" stroke="currentColor" strokeWidth="1.5">
+                  <rect x="12" y="28" width="40" height="28" rx="2"/>
+                  <path d="M20 28V16C20 12 24 8 32 8C40 8 44 12 44 16V28"/>
+                  <line x1="32" y1="38" x2="32" y2="46"/>
+                  <circle cx="32" cy="42" r="3"/>
+                </svg>
+              </div>
               <h4>Modern Infrastructures</h4>
               <p>Equipped with advanced technology, our facility ensures efficiency, consistency, and world-class production.</p>
-            </a>
-            <a href="/about" className="strength-card reveal">
-              <div className="strength-icon">📋</div>
+            </div>
+            <div className="strength-card reveal">
+              <div className="strength-icon-wrapper">
+                <svg className="strength-icon" viewBox="0 0 64 64" fill="none" stroke="currentColor" strokeWidth="1.5">
+                  <rect x="12" y="12" width="40" height="40" rx="2"/>
+                  <line x1="20" y1="24" x2="44" y2="24"/>
+                  <line x1="20" y1="32" x2="44" y2="32"/>
+                  <line x1="20" y1="40" x2="36" y2="40"/>
+                </svg>
+              </div>
               <h4>Comprehensive Tea Solutions</h4>
               <p>We deliver end-to-end tea services, from custom blends to global-ready packaging, tailored to market needs.</p>
-            </a>
-            <a href="/about" className="strength-card reveal">
-              <div className="strength-icon">✅</div>
+            </div>
+            <div className="strength-card reveal">
+              <div className="strength-icon-wrapper">
+                <svg className="strength-icon" viewBox="0 0 64 64" fill="none" stroke="currentColor" strokeWidth="1.5">
+                  <circle cx="32" cy="32" r="20"/>
+                  <path d="M22 32L28 38L42 24"/>
+                </svg>
+              </div>
               <h4>Quality Assurance & Certification</h4>
               <p>Every blend meets the highest standards of quality, sustainability, and ethical sourcing—guaranteed.</p>
-            </a>
-            <a href="/about" className="strength-card reveal">
-              <div className="strength-icon">💚</div>
+            </div>
+            <div className="strength-card reveal">
+              <div className="strength-icon-wrapper">
+                <svg className="strength-icon" viewBox="0 0 64 64" fill="none" stroke="currentColor" strokeWidth="1.5">
+                  <path d="M32 12C20 12 12 20 12 32C12 44 32 56 32 56C32 56 52 44 52 32C52 20 44 12 32 12Z"/>
+                  <circle cx="32" cy="28" r="6"/>
+                </svg>
+              </div>
               <h4>Empowering Communities</h4>
               <p>We support plantation families, focusing on children's education through impactful, long-term initiatives.</p>
-            </a>
+            </div>
           </div>
         </section>
 
