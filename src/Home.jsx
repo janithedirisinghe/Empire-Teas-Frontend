@@ -180,43 +180,61 @@ export default function EmpireHome() {
       {/* WHAT WE OFFER SECTION */}
       <main>
         <section id="about" className="section about">
-          <div className="section-header">
+          <div className="about-header">
+            <div className="tea-leaf-decoration">🍃</div>
+            <p className="section-welcome">WELCOME TO EMPIRE TEAS</p>
             <h2>WHAT WE OFFER</h2>
           </div>
-          <div className="content-grid">
-            <div>
-              <p>
-                With deep knowledge of taste, tradition, and market needs, we specialize in
-                sourcing, blending, and crafting custom teas. From bulk supply to private-label
-                solutions and global brands, we deliver with reliability, integrity, and excellence.
-              </p>
-              <p>
-                Empire Teas proudly presents Hyson, Thurson, and Akina—globally recognized
-                brands offering premium Ceylon and African-origin teas. Each blend is packed in
-                innovative, high-quality packaging to ensure freshness and appeal to modern tea
-                lovers worldwide.
-              </p>
-            </div>
-            <img src="/assets/factory.jpg" alt="Tea products" loading="lazy" className="reveal" />
+          
+          <div className="about-description">
+            <p>
+              With deep knowledge of taste, tradition, and market needs, we specialize in
+              sourcing, blending, and crafting custom teas. From bulk supply to private-label
+              solutions and global brands, we deliver with reliability, integrity, and excellence.
+            </p>
+            <p>
+              Empire Teas proudly presents Hyson, Thurson, and Akina—globally recognized
+              brands offering premium Ceylon and African-origin teas. Each blend is packed in
+              innovative, high-quality packaging to ensure freshness and appeal to modern tea
+              lovers worldwide.
+            </p>
           </div>
 
-          {/* Service Cards */}
-          <div className="service-grid">
-            <a href="/brands" className="service-card reveal">
-              <div className="service-icon">🏷️</div>
-              <h4>Our Brands</h4>
-              <p>Hyson, Thurson, Akina & Ceylon Wild Harvest—blends rooted in heritage, crafted for tea lovers.</p>
-            </a>
-            <a href="/services/private-labels" className="service-card reveal">
-              <div className="service-icon">📦</div>
-              <h4>Private Labels</h4>
-              <p>Custom teas and packaging—crafted to your vision, delivered with quality and global reach.</p>
-            </a>
-            <a href="/services/bulk-teas" className="service-card reveal">
-              <div className="service-icon">☕</div>
-              <h4>Bulk Teas</h4>
-              <p>Bulk teas, expertly sourced and graded—trusted by brands for quality, scale, and consistency.</p>
-            </a>
+          {/* Service Cards with Images */}
+          <div className="service-image-grid">
+            <div className="service-image-card reveal">
+              <img src="https://images.unsplash.com/photo-1564890369478-c89ca6d9cde9?w=800&q=80" alt="Our Brands" loading="lazy" />
+              <div className="service-overlay">
+                <p className="service-description">Hyson, Thurson, Akina & Ceylon Wild Harvest—blends rooted in heritage, crafted for tea lovers.</p>
+                <hr className="service-divider" />
+                <div className="service-footer">
+                  <button className="service-arrow">→</button>
+                  <h3>Our Brands</h3>
+                </div>
+              </div>
+            </div>
+            <div className="service-image-card reveal">
+              <img src="https://images.unsplash.com/photo-1571934811356-5cc061b6821f?w=800&q=80" alt="Private Labels" loading="lazy" />
+              <div className="service-overlay">
+                <p className="service-description">Custom teas and packaging—crafted to your vision, delivered with quality and global reach.</p>
+                <hr className="service-divider" />
+                <div className="service-footer">
+                  <button className="service-arrow">→</button>
+                  <h3>Private Labels</h3>
+                </div>
+              </div>
+            </div>
+            <div className="service-image-card reveal">
+              <img src="https://images.unsplash.com/photo-1597318112836-74e9b3ba7edb?w=800&q=80" alt="Bulk Teas" loading="lazy" />
+              <div className="service-overlay">
+                <p className="service-description">Bulk teas, expertly sourced and graded—trusted by brands for quality, scale, and consistency.</p>
+                <hr className="service-divider" />
+                <div className="service-footer">
+                  <button className="service-arrow">→</button>
+                  <h3>Bulk Teas</h3>
+                </div>
+              </div>
+            </div>
           </div>
         </section>
 
